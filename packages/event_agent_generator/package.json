@@ -29,11 +29,11 @@
   "homepage": "https://github.com/receptron/graphai_utils/tree/main/packages/vue-text-input-agent-generator#readme",
   "dependencies": {},
   "devDependencies": {
-    "@vitejs/plugin-vue": "^6.1.1",
+    "@vitejs/plugin-vue": "^6.1.2",
     "@vue/tsconfig": "^0.9.1",
-    "vite": "^8.4.1",
-    "vue": "^3.5.47",
-    "vue-tsc": "^3.3.14"
+    "vite": "^8.4.6",
+    "vue": "^3.5.48",
+    "vue-tsc": "^3.4.4"
   },
   "types": "./lib/index.d.ts",
   "directories": {
