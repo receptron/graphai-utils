@@ -1,5 +1,5 @@
 // streamMockAgent client.
-// npx ts-node -r tsconfig-paths/register test/test_stream_completions.ts
+// npx tsx test/test_stream_completions.ts
 
 import test from "node:test";
 

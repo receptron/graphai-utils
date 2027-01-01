@@ -1,5 +1,5 @@
 // echoAgent client.
-// npx ts-node -r tsconfig-paths/register test/client.ts
+// npx tsx test/client.ts
 
 import { AgentFunctionContext, NodeState } from "graphai";
 
