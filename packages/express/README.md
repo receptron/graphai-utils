@@ -57,7 +57,7 @@ curl -X POST -H "Content-Type: application/json" -d '{"params": {"message" : "he
 ### from GraphAI Client
 
 ```
-npx ts-node  test/stream_graph.ts
+npx tsx test/stream_graph.ts
 ```
 
 ### for this middleware development
